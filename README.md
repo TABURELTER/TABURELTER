@@ -17,9 +17,9 @@
     <td align="center" width="50%" valign="top">
       <h3>🍎 iOS Force</h3>
       <br/>
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swift/swift-original.svg" alt="Swift" width="85" height="85"/>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swift/swift-original.svg" alt="Swift" width="75" height="75"/>
       &nbsp;&nbsp;&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/xcode/xcode-original.svg" alt="Xcode" width="85" height="85"/>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/xcode/xcode-original.svg" alt="Xcode" width="75" height="75"/>
       <br/><br/>
     </td>
     <td align="center" width="50%" valign="top">
